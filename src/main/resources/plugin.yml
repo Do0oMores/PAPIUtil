@@ -1,0 +1,6 @@
+name: PAPIUtil
+version: '1.0'
+main: top.mores.pAPIUtil.PAPIUtil
+api-version: '1.20'
+authors: [ Mores ]
+description: PAPI
